@@ -1,23 +1,3 @@
-# import pandas as pd
-# from sklearn.cluster import KMeans
-# from sklearn.preprocessing import StandardScaler
-# import joblib
-# import os
-#
-# def run_clustering(df, n_clusters=8, features=None, save_model_path='models/kmeans_products.joblib'):
-#     os.makedirs(os.path.dirname(save_model_path), exist_ok=True)
-#     if features is None:
-#         features = ['price_final','rating','rating_count']
-#     use = [f for f in features if f in df.columns]
-#     X = df[use].fillna(0).copy()
-#     scaler = StandardScaler()
-#     Xs = scaler.fit_transform(X)
-#     kmeans = KMeans(n_clusters=n_clusters, random_state=42, n_init=10)
-#     labels = kmeans.fit_predict(Xs)
-#     df['cluster'] = labels
-#     joblib.dump({'kmeans':kmeans, 'scaler':scaler, 'features':use}, save_model_path)
-#     print(f"Saved clustering model to {save_model_path}")
-#     return df, kmeans, scaler
 
 
 import pandas as pd
